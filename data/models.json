@@ -1,0 +1,4257 @@
+[
+ {
+  "provider": "openrouter",
+  "model": "meta/muse-ember-1.1:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "~recursive/flint-latest:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "recursive/flint-v1.1:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "scaledown/toolcall:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "liquid/lfm-3-1.7b:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "~z-ai/glm-latest:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "z-ai/glm-5.3:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "google/gemma-4-31b-it:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "google/lyria-3-pro-preview",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "google/lyria-3-clip-preview",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "openrouter",
+  "model": "openrouter/free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "kilo-auto/free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "upstage/solar-mini-4-5-free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "meta/muse-ember-1.1:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "recursive/flint-v1.1:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "scaledown/toolcall:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "z-ai/glm-5.3:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "google/lyria-3-pro-preview",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "google/lyria-3-clip-preview",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "openrouter/free",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "meta/muse-ember-1.1",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "recursive/flint-v1.1",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "subquadratic/subq-savant-1.4",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "scaledown/toolcall",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "kilo-gateway",
+  "model": "stealth/glyph-cluster",
+  "how": "$0 endpoint"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "bigcode/starcoder2-15b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "fastino/gliner2-pii",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "google/gemma-3-12b-it",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "google/gemma-3-4b-it",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "minimaxai/minimax-m3.1-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/ai-synthetic-video-detector",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/cosmos-reason2-8b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/embed-qa-4",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/ising-calibration-1.5-31b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/llama-3.2-nv-embedqa-1b-v1",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-content-safety",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-embed-1b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-embed-8b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nv-embedqa-mistral-7b-v2",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/nvclip",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "nvidia/riva-translate-4b-instruct-v2",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "perplexity-ai/pplx-decider-v1.3",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "poolside/laguna-xs-2.1",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "qwen/qwen4-35b-a3b",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "snowflake/arctic-embed-l",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "stepfun-ai/step-5-preview",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "thinkingmachines/inkling-2-mini",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "thinkingmachines/inkling-2-small",
+  "how": "free tier"
+ },
+ {
+  "provider": "nvidia-nim",
+  "model": "z-ai/glm-5.3-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4-Pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "early-access/EA-29B-A4B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "MedAIBase/AntAngelMed",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "meituan-longcat/LongCat-Flash-Lite",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "MiniMax/MiniMax-M1-80k",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "MiniMax/MiniMax-M3",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "mistralai/Mistral-Large-Instruct-2407",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "MusePublic/Qwen-Image-Edit",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "nex-agi/Nex-N2.5-mini",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "nex-agi/Nex-N2.5-Pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "opencompass/CompassJudger-1-32B-Instruct",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "OpenGVLab/InternVL3_5-241B-A28B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "PaddlePaddle/ERNIE-4.5-0.3B-PT",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "PaddlePaddle/ERNIE-4.5-21B-A3B-PT",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "PaddlePaddle/ERNIE-4.5-300B-A47B-PT",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen-Image-Edit",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.5-122B-A10B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.5-27B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.5-397B-A17B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.8-27B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen3.8-Flash-Next",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Shanghai_AI_Laboratory/Intern-S1",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Shanghai_AI_Laboratory/Intern-S1-mini",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "Shanghai_AI_Laboratory/Intern-S2-Preview",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "stepfun-ai/Step-3.5-Flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "stepfun-ai/Step-3.7-Flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "stepfun-ai/Step-5-Preview",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2412",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2504",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "XingChen-AGI/Xing4.0-29B-A4B",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "XingChen-AGI/Xing4.0-29B-Intent",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "XingChen-AGI/Xing4.1-Preview",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "ZhipuAI/GLM-4.7-Flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "modelscope",
+  "model": "ZhipuAI/GLM-5.2",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "beam",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "glm-5.4",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "nemotron-3-ultra",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "glm-5.3-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "hy4",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "mistral-large-4",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "muse-spark-open",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "clef:27b",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "glm-5.3",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "kimi-k2.7-code",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "glm-5.2",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "mimo-v2.6-pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "gemma4:31b",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "deepseek-v4.1-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "kimi-k2.6",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "kimi-k3.1-pro",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "deepseek-v4.1-flash:1017",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "kimi-k3",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "deepseek-v4.1-flash:1214",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "inkling-2-small",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "mimo-v2.6-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "deepseek-v4-pro:0813",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "gpt-oss:120b",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "minimax-m3",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "minimax-m3.1-flash",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "nemotron-3-super",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "gpt-oss:20b",
+  "how": "free tier"
+ },
+ {
+  "provider": "ollama-cloud",
+  "model": "ergo",
+  "how": "free tier"
+ },
+ {
+  "provider": "cerebras",
+  "model": "gpt-oss-120b",
+  "how": "one-time promo credit"
+ },
+ {
+  "provider": "cerebras",
+  "model": "inkling-2-small",
+  "how": "one-time promo credit"
+ },
+ {
+  "provider": "cerebras",
+  "model": "qwen-3.8-27b",
+  "how": "one-time promo credit"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.4-nano",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-6.2-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "tencent/hy4-flash",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-6.1-terra",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "meta/muse-spark-open",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "mistralai/mistral-large-4",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-6.1-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.3-codex",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-6-luna",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-6-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "x-ai/grok-4.7",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "z-ai/glm-5.3-flash",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "nvidia/nemotron-3.5-lightning",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "z-ai/glm-5.3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "nvidia/nemotron-3-ultra",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "moonshotai/kimi-k3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "x-ai/grok-4.6",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.6-luna",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.6-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.6-terra",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "minimax/minimax-m3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "x-ai/grok-4.3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.4-mini",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "meta/llama-4-maverick",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "meta/llama-3.3-70b-instruct",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "moonshotai/kimi-k2.6",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "mistralai/mistral-large-3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-audio-1.5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "pollinations/midijourney-large",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "qwen/qwen3guard-gen-8b",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "x-ai/grok-4.20",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5-nano",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-5.4",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openai/gpt-audio-mini",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "pollinations/midijourney",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/microsoft-decision-1.1",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "vllm-sr/d3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/microsoft-decision-1",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "respan/span-01-lite",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/CloudCompile/fusion-exp-free",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/pollinations-ai/polli",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/pollinations-ai/floret",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/pollinations-ai/catgpt",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/pollinations-ai/opposite-prompt",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/azure-nemotron-3-ultra:data-zone",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/azure-gpt-5.4-nano",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/scriptsnsenses-sys/gpt-6-luna:free",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Catniti/qwen3.8-27b",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Bakhshi7889/step-5-preview",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-foundry-legal",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-prism-media",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-kite-fulfilment",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-helios-grid",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-orbit-education",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-quill-co",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-lumen-health",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-atlas-freight",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-verdant-analytics",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/rekty/towers-sky-brew-labs",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/fabricetayou/fabel",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/fabricetayou/pica",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/patbing/tower-reviewer",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/patbing/tower-writer",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/patbing/tower-researcher",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/nemotron-3.5-bolt",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/laguna-xs-2.1",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/step-5-preview",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/nemotron-3.5-lightning",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/nemotron-3-ultra",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-signal-reports",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-echo-support",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-ledger-owls",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-pixel-bloom",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-nova-outreach",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-byte-foundry",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-hexa-research",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/mhmdrizki803-boop/towers-aurora-copy",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-leasing",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-fieldnote",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-orbit",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-copperline",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-harbor",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-lantern",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-tidepool",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-quietloop",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-emberforge",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-lobby",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Marcus-Mok-GH/pt-northwind",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-concierge",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-mise-en-place",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-fieldnotes",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-soundpost",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-tinyfactory",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-civic-atlas",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-shelflife",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-papertrail-bio",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-clearclause",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-loop-and-loom",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/xiaotian1171/atrium-northstar-climate",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-kitchen-table",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-patchwork",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-stillwater",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-fieldnotes",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-noticeboard",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tower-tidewatch",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/grok-4.20-fast",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/danhquach/prompt-enhancer",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/danhquach/bug-report-writer",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Catniti/gemini-4-hydrogen",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Davizigjojo/blazerrouter",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Saauf/llama3.1-8B:ultrafast",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Derlifed/retail-fastfood-interview-coach",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Guest453/idea-judge",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Creatneworld/pen",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Guest453/show-your-work",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Catniti/catniti-ai-agent",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Catniti/agnes-3.0-flash",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/gpt-5.6-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/claude-fable-5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/grok-4-6",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/kimi-k3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/claude-opus-5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/claude-sonnet-5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/gpt-5-5",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/gpt-5-4",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/gpt-5-6-luna",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/claude-opus-4-8",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/glm-5-2",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/deepseek-v4-pro",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/qwen3-coder-480b",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/AkshayCoder48/grok-4-3",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/fadyabohamza-netizen/frugal",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/aikhusus2025-ctrl/sirius-scorekeeper",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/gotcha-scout",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/tiered-health-router",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/afanasevmylife/gazette",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/afanasevmylife/polyrouter",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/3D-agent",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/aikhusus2025-ctrl/sirius-elevator",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/aikhusus2025-ctrl/ember-perch",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/Catniti/nemotron-3.5-lightning",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/smplstuff/title-generator",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/YoannDev90/qwen3.7-flash",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/MarcosFRG/glm-5.3-flash",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/inferenceport-ai-lightning-text-v2-expanded-knowledge",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/vendouple/grok-4.6",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/vendouple/gpt-6.1-sol",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/inferenceport.ai-gpt-oss-20b",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/inferenceport-ai-lightning-text-v2",
+  "how": "daily free pollen"
+ },
+ {
+  "provider": "pollinations",
+  "model": "tongyi-mai/z-image-turbo",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "openmoss/moss-image",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/mai-image-2.7",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/mai-image-2.7-flash",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "black-forest-labs/flux.1.1-pro",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/mai-image-2.6",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "microsoft/mai-image-2.6-flash",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "black-forest-labs/flux.2-flex",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "black-forest-labs/flux.2-klein-4b",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "black-forest-labs/flux.1-kontext-pro",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "black-forest-labs/flux.1-schnell",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/grok-imagine-2-quest",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/tomdacatto/gpt-image-2.5-sunburst",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/inferenceport-ai-lightning-image-plus",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "pollinations",
+  "model": "community/sharktide/inferenceport-ai-lightning-image-turbo",
+  "how": "daily free pollen (image)"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/happywan",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/happywan-prime",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen-3-14b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen-3-30b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen-3-32b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-coder-30b-a3b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-coder-next",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-embedding-0.6b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-embedding-4b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-embedding-8b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-next-80b-a3b-instruct",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3-vl-instruct",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.5-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.5-plus",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.6-27b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.6-35b-a3b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.6-plus",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.7-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.7-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.7-plus",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-2.4t-a95b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-27b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-max-0902",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-max-prime",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen3.8-omni-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen4-35b-a3b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/qwen4-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.5-t2v-preview",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.6-i2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.6-i2v-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.6-r2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.6-r2v-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.6-t2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.7-r2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v2.7-t2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v3.0-video",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "alibaba/wan-v3.0-video-prime",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/ergo-1.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/nova-2-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/nova-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/nova-micro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/nova-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "amazon/titan-embed-text-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5.1-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5.2-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-fable-5.2-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-haiku-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-haiku-4.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-haiku-5.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-haiku-5.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.6-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.7-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.8",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.8-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-4.8-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5.5-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-opus-5.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-4.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-4.6-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-5.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "anthropic/claude-sonnet-5.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "assemblyai/stt-3.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "assemblyai/tts-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "assemblyai/tts-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "assemblyai/universal-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "baseten/bison-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "baseten/elephant-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "baseten/groundhog-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "baseten/joey-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "baseten/mammoth-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-2-flex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-2-klein-4b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-2-klein-9b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-2-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-2-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-3-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-3-image-klein",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-3-video",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-3.1-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-3.1-video",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-kontext-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-kontext-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-pro-1.0-fill",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-pro-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bfl/flux-pro-1.1-ultra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seed-2.1-turbo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-2.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-2.0-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-2.0-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-2.5-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-v1.0-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedance-v1.0-pro-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedream-4.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedream-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedream-5.0-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedream-5.0-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "bytedance/seedream-5.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "callstack/apex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/command-a",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/embed-v4.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/embed-v5.0-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/embed-v5.0-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/rerank-v3.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/rerank-v4-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/rerank-v4-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/rerank-v5-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "cohere/rerank-v5-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "convaiinnovations/laya",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-r1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v3.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v3.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v3.2-thinking",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4-flash-vision-exp",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash-1017-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "deepseek/deepseek-v4.1-flash-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-flash-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-flash-v2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-multilingual-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-realtime-v1-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-realtime-v1-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-v3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-v3-conversational",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-v4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/eleven-v4-turbo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/music-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/music-v2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/scribe-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/scribe-v2-realtime",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elevenlabs/sound-effects-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "elorian/glimpse",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fireworks/ember-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/drama-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/s1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/s2-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/s2.1-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/s3-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/s3-pro-free",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/transcribe-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "fish-audio/transcribe-2-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-2.5-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-2.5-flash-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-2.5-flash-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-2.5-flash-lite-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-2.5-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3-flash-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3-pro-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-flash-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-flash-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-flash-lite-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-flash-lite-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-pro-preview",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.1-pro-preview-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.5-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.5-flash-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.5-flash-lite-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.5-transcribe",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.5-transcribe-live",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.6-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.6-flash-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.7-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.8-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.8-flash-lite-tts",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.8-flash-tts",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.8-live",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-3.8-live-extended-thinking",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-4-argon",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-4-carbon",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-4-hydrogen",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-4-neon",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-4-neon-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-decision-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-embedding-001",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-embedding-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-nano-banana-2.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-nano-banana-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-omni-1.2-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-omni-flash-preview",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-transcribe-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemini-transcribe-live-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemma-4-26b-a4b-it",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/gemma-4-31b-it",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/text-embedding-005",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/text-multilingual-embedding-002",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/veo-3.1-fast-generate-001",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/veo-3.1-generate-001",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "google/veo-3.1-lite-generate-001",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "heygen/heygen-decision-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "heygen/heygen-decision-1-turbo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "heygen/heygen-video-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "humansand/ampersand-v0.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inception/mercury-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.0-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.0-flash-fin",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.0-flash-sante",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.0-flash-vl",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inclusionai/ling-3.1-flash-1019",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inference-net/schematron-v2-small",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inference-net/schematron-v2-turbo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "interfaze/interfaze-beta",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inworld/inworld-stt-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inworld/inworld-tts-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "inworld/inworld-tts-2-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-4.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-4.0-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-image-4.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v2.5-turbo-i2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v2.5-turbo-t2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v2.6-i2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v2.6-motion-control",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v2.6-t2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v3.0-i2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v3.0-motion-control",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "klingai/kling-v3.0-t2v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "liquid/d1.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "liquid/d1.2-ultra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "liquid/d1.3-ultra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "liquid/lfm2.5-24b-a2b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meituan/longcat-2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-3.1-70b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-3.1-8b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-3.3-70b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-4-maverick",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-4-scout",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/llama-guard-4-12b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-ember",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-ember-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-glimmer-30b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-image-1.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-1.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-1.2-contributor",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-1.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-1.3-contributor",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-spark-open",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "meta/muse-wonder-1.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/decision-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-image-2.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-image-2.6-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-image-2.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-image-2.7-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-transcribe-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-transcribe-2-streaming",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-transcribe-2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-voice-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-voice-2-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-voice-2.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/mai-voice-2.1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "microsoft/microsoft-decision-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-h3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-h3-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-h3-image-highspeed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-h3-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m2.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m2.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m3.1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "minimax/minimax-m4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/codestral",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/codestral-embed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/ministral-14b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/ministral-3b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/ministral-8b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-embed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-large-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-large-4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-medium-3.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-nemo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/mistral-small",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/voxtral-mini-transcribe-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/voxtral-mini-tts-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mistral/voxtral-small-transcribe-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "mixedbread/toast-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "modaic/mo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k2.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k2.7-code",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k2.7-code-highspeed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k3-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "moonshotai/kimi-k3.1-pro-highspeed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "morph/morph-v3-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "morph/morph-v3-large",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nace-ai/drex-max-v1.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nace-ai/drex-max-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-3-super-120b-a12b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-3.5-lightning",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-3.5-lightning-free",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-3.5-super-vl",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-nano-12b-v2-vl",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "nvidia/nemotron-nano-9b-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-mini-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-mini-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4.1-nano",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-mini-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-mini-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-mini-transcribe",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-4o-transcribe",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5-codex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5-nano",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.1-codex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.1-codex-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.1-codex-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.1-thinking",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.1-thinking-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.2-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.2-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.2-codex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.2-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.3-codex",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.3-codex-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-mini-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-mini-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-nano",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-nano-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.4-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.5-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.5-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.5-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.5-pro-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-luna",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-luna-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-luna-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-sol",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-sol-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-sol-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-terra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-terra-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-5.6-terra-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-astra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-astra-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-astra-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-luna",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-luna-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-luna-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-luna-decisions",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-sol",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-sol-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6-sol-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.1-sol",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.1-sol-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.1-sol-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.1-terra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.1-terra-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.2-astra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.2-astra-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.2-sol",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.2-sol-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.3-astra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-6.3-astra-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-image-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-image-2.5-flare",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-image-2.5-sunburst",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-image-2.6-flare",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-image-2.6-sunburst",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-live-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-live-1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-live-transcribe",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-oss-120b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-oss-20b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-oss-safeguard-120b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-oss-safeguard-20b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-realtime-1.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-realtime-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-realtime-2.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-realtime-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-realtime-whisper",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/gpt-transcribe",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/o1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/o3-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/o4-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/text-embedding-3-large",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/text-embedding-3-small",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/text-embedding-ada-002",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/tts-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/tts-1-hd",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "openai/whisper-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "paperinstruments/ultramarine-1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "parallel/parallel-decisions-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "particle/particle-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-decider-flash-v1.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-decider-flash-v1.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-decider-v1.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-decider-v1.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-embed-v1-0.6b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/pplx-embed-v1-4b",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "perplexity/sonar",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "quiverai/arrow-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "quiverai/arrow-2-telos",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1-flash-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1-utility",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recraft/recraft-v4.1-utility-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "recursive/flint-v1.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "reflection/beam",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "reflection/beam-contributor",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "sakana/fugu-max",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "sakana/fugu-ultra",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "sakana/fugu-ultra-v2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "sakana/namazu",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "scaledown/extract-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "scaledown/scaledown-classify-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "scaledown/scaledown-extract-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "scaledown/scaledown-summarize-1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "scaledown/toolcall",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "stealth/glyph-cluster",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "stepfun/step-3.7-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "stepfun/step-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "stepfun/step-5-preview",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "subquadratic/subq-savant-1.4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "subquadratic/subq-snap-1.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy-mt2-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy-mt2-plus",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy-mt2-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy4-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "tencent/hy4-preview",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "thinkingmachines/inkling",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "thinkingmachines/inkling-2-mini",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "thinkingmachines/inkling-2-small",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "thinkingmachines/inkling-small",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "topaz/proteus",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "topaz/starlight-precise-2.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "topaz/wonder-3.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "typesafe-ai/jev",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "typesafe-ai/jev-1.13.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "typesafe-ai/jev-1.14.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/rerank-2.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/rerank-2.5-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/rerank-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/rerank-3-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-3-large",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-3.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-3.5-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-4-large",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-4-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-code-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-code-3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-finance-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "voyage/voyage-law-2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-multi-agent",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-multi-agent-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-multi-agent-beta",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-non-reasoning",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-non-reasoning-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-non-reasoning-beta",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-reasoning",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-reasoning-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.20-reasoning-beta",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.3-batch",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-4.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-imagine-image",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-imagine-image-2.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-imagine-video",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-imagine-video-1.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-imagine-video-1.5-lite",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-stt",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-tts",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "spacexai/grok-voice-3.0",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "xiaomi/mimo-v2.6-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "xiaomi/mimo-v2.6-pro",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "xiaomi/mimo-v2.6-pro-ultraspeed",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.5-air",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.5v",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.6",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.7",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.7-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-4.7-flashx",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5-turbo",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.1",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.2",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.2-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.3",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.3-fast",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.3-flash",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.3-flashx",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.3-flashx-legal",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5.4",
+  "how": "monthly free credits"
+ },
+ {
+  "provider": "vercel-ai-gateway",
+  "model": "zai/glm-5v-turbo",
+  "how": "monthly free credits"
+ }
+]
