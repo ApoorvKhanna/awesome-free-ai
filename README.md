@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
-[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
+[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-95-6C5CE7?style=flat-square)](#-free-llm--chat-apis-95)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,13 +24,13 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **95 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
 | Symbol | Meaning |
 |---|---|
-| 🟢 Always free (63) | A permanent free tier or free models |
+| 🟢 Always free (64) | A permanent free tier or free models |
 | 🔁 Renews (38) | Free credits that refill daily or monthly |
 | 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
@@ -80,7 +80,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 | Section | Entries | Go |
 |---|---|---|
-| 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
+| 🧠 Free LLM & chat APIs | **95** | [jump](#-free-llm--chat-apis-95) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
@@ -88,7 +88,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
-## 🧠 Free LLM & chat APIs (94)
+## 🧠 Free LLM & chat APIs (95)
 
 | Service | Type | What you get for $0 | OpenAI-compatible base URL | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|---|
@@ -123,6 +123,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**SiliconFlow**](https://www.siliconflow.cn/pricing) | 🟢 Always free | Several models are free (e.g. GLM-Z1-9B, Hunyuan-MT-7B, bge-m3, Kolors, SenseVoiceSmall) | `https://api.siliconflow.cn/v1` | New users usually also get sign-up credit (amount not stated); free-model rate limits not published | ❔ | [proof](https://www.siliconflow.cn/pricing) |
 | [**Tinker (Thinking Machines Lab)**](https://thinkingmachines.ai/tinker/pricing/) | 🟢 Always free | Free-tier model ID for Inkling 2 Mini priced at $0.00 for prefill, sample and train | `https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1` | 64K context limit on the free tier; subject to rate limits, exact limits not published | ❔ | [proof](https://thinkingmachines.ai/tinker/pricing/) |
 | [**Together AI**](https://www.together.ai) | 🟢 Always free | One model priced Free on the price list: Ternary Bonsai 27B | `https://api.together.ai/v1` | Only this model is listed as Free; all other models are paid per token | ❔ | [proof](https://www.together.ai/pricing) |
+| [**Vaaya**](https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=khairallah) | 🟢 Always free | GPT-OSS 120B, DeepSeek V4 Flash, Gemma 4 26B and GPT-OSS 20B: 200,000 tokens/day and 30 RPM per account, shared across models. Also 5,000 speech characters, 30 transcription minutes and 1,000,000 embedding tokens a day | `https://vaaya.ai/api/llm/v1` | One key per GitHub account at least 90 days old; resets at midnight IST; not available in mainland China | ✅ | [proof](https://vaaya.ai/free-llm-api) |
 | [**Z.ai (Zhipu GLM) Flash models**](https://z.ai) | 🟢 Always free | Three models priced Free: GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash | `https://api.z.ai/api/paas/v4/` | Only these Flash models are free; others are paid (Limited-time Free applies to cached input storage only) | ❔ | [proof](https://docs.z.ai/guides/overview/pricing) |
 | [**Zhipu BigModel (China)**](https://docs.bigmodel.cn/cn/guide/start/model-overview) | 🟢 Always free | Free models incl. GLM-4.7-Flash, GLM-4.5-Flash, GLM-4-Flash-250414, GLM-4.6V-Flash, CogView-3-Flash | `https://open.bigmodel.cn/api/paas/v4` | Concurrency limits per model and account tier; exact free-model limits not published | ❔ | [proof](https://docs.bigmodel.cn/cn/guide/start/model-overview) |
 | [**Aion Labs**](https://www.aionlabs.ai/pricing/) | 🔁 Renews | Free Tier ($0) with a daily credit allowance for agent jobs, the API and browser chat | `https://api.aionlabs.ai/v1` | Payment card is verified to activate the free tier (never charged); credit amount not published | 💳 | [proof](https://www.aionlabs.ai/pricing/) |

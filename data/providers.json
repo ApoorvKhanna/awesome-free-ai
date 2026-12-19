@@ -1986,5 +1986,19 @@
   "openai_compatible": true,
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
+ },
+ {
+  "id": "vaaya",
+  "name": "Vaaya",
+  "cat": "llm",
+  "tier": "permanent",
+  "url": "https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=khairallah",
+  "base_url": "https://vaaya.ai/api/llm/v1",
+  "free": "GPT-OSS 120B, DeepSeek V4 Flash, Gemma 4 26B and GPT-OSS 20B: 200,000 tokens/day and 30 RPM per account, shared across models. Also 5,000 speech characters, 30 transcription minutes and 1,000,000 embedding tokens a day",
+  "limits": "One key per GitHub account at least 90 days old; resets at midnight IST; not available in mainland China",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://vaaya.ai/free-llm-api",
+  "checked": "2026-12-19"
  }
 ]
